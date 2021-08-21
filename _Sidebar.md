@@ -3,8 +3,9 @@
 #### [Home](Home)
 #### [Visión del Proyecto](Visión-del-Proyecto)
 - [Visual Story Map](Visual-Story-Map)
+#### [Seguimiento y Control](Seguimiento-y-Control)
+- [Canvas del equipo](Canvas-del-equipo)
 #### [Requerimientos](Requerimientos)
 #### [Arquitectura del Sistema](Arquitectura-del-Sistema)
 #### [Documentación para Usuarios](Documentación-para-Usuarios)
-#### [Seguimiento y Control](Seguimiento-y-Control)
 
