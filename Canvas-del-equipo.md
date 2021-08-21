@@ -1,1 +1,1 @@
-[Canvas de equipo](https://miro.com/welcomeonboard/Wk5RM2ZLOGdNSWdqQzRsTUxUclJtQ3ljT0V1ZnIyZWlqd0JjdHB6bEE1MllRUm1DUFlIWXA4dkQ4TVY4TXBFOXwzMDc0NDU3MzU2MTAxODk1MTc2)
+Enlace a Miro del [Canvas de equipo](https://miro.com/welcomeonboard/Wk5RM2ZLOGdNSWdqQzRsTUxUclJtQ3ljT0V1ZnIyZWlqd0JjdHB6bEE1MllRUm1DUFlIWXA4dkQ4TVY4TXBFOXwzMDc0NDU3MzU2MTAxODk1MTc2)
