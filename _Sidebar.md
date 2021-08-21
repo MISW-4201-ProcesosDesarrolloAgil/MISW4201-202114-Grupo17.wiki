@@ -1,6 +1,7 @@
 ### Menú
 
-- [Lanzamiento de la iteración 1](Lanzamiento_iteración_1)
+## Home
+- [Equipo](home)
 - [Historias de usuario](Historias_de_usuario)
 - [Prototipos individuales de la página principal de la aplicación](Prototipos_individuales)
 - [Prototipo consolidado de la página principal de la aplicación](Prototipo_consolidado)
