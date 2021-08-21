@@ -2,7 +2,8 @@
 
 #### Home
 - [Equipo](Home)
-- [Historias de usuario](Historias_de_usuario)
+#### [Visión del Proyecto](Visión del Proyecto)
+- [Historias de usuario](Visión del Proyecto)
 - [Prototipos individuales de la página principal de la aplicación](Prototipos_individuales)
 - [Prototipo consolidado de la página principal de la aplicación](Prototipo_consolidado)
 - [Retrospectiva DAKI iteración 1](Retrospectiva_DAKI)
