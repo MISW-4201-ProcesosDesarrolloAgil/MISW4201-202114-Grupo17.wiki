@@ -8,7 +8,7 @@
 
 | Apellidos | Nombres | Correo @uniandes.edu.co | Usuario de GitHub | Rol |
 | --------- | ------- | ---------------- | ----------------- | ------- |
-| Luna Gélvez | Edgar Fabian | ****@uniandes.edu.co | [@Gerzon](https://github.com/Gerzon-MISO) | Representante Product Owner |
-| Larios | Daniel Alberto | ****@uniandes.edu.co | [@Gustavo](https://github.com/gustavogv14) | Desarrollador |
-| Nieto Zárate | Juan Carlos | ****@uniandes.edu.co | [@José](https://github.com/J3LopezL) | Desarrollador |
+| Luna Gélvez | Edgar Fabian | ****@uniandes.edu.co | [@Edgar](https://github.com/EdgarLunaG-442) | Representante Product Owner |
+| Larios Torres | Daniel Alberto | ****@uniandes.edu.co | [@Daniel](https://github.com/dlariosuniandes) | Desarrollador |
+| Nieto Zárate | Juan Carlos | ****@uniandes.edu.co | [@Juan](https://github.com/jc-nieto) | Desarrollador |
 | Bautista González | Gerzon Guillermo | g.bautistag@uniandes.edu.co | [@Gerzon](https://github.com/Gerzon-MISO) | Scrum Master |
