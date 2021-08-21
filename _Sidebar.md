@@ -1,7 +1,7 @@
 ### Menú
 
 - [Home](Home)
-#### [Visión del Proyecto](Visión del Proyecto)
+#### [Visión del Proyecto](Visión-del-Proyecto)
 - [Visión del Proyecto](Visión-del-Proyecto)
 - [Prototipos individuales de la página principal de la aplicación](Prototipos_individuales)
 - [Prototipo consolidado de la página principal de la aplicación](Prototipo_consolidado)
