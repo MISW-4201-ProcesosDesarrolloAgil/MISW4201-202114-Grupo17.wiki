@@ -3,7 +3,7 @@
 
 | Nombre | Ubicación (url/directorio) | Propósito |
 |---|---|---|
-| MISW4201-202114-Grupo17 | https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo17 | Repositorio para el proyecto Ionic |
+| MISW4201-202114-Grupo17 | [URL repositorio Grupo 17](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo17) | Repositorio para el proyecto Ionic |
   
 ### Ramas
 ---
