@@ -9,7 +9,7 @@
 - [Velocidad del equipo](Velocidad-del-equipo)
 - [Sesión de estimación](Sesión-estimación)
 #### [Requerimientos](Requerimientos)
-- [listado de Historias de Usuario](Listado-Historias-de-Usuario)
+- [Listado de Historias de Usuario](Listado-Historias-de-Usuario)
 #### [Flujos de trabajo](Flujos-de-trabajo)
 - [Flujo de trabajo](Flujo-de-trabajo)
 #### [Arquitectura del Sistema](Arquitectura-del-Sistema)
