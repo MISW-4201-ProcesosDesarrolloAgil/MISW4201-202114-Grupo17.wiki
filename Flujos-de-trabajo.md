@@ -1,0 +1,1 @@
+El objetivo de esta sección es proveer la información del flujo de trabajo acordado por el equipo.
