@@ -1,3 +1,5 @@
+# Información del equipo de desarrollo:
+
 <table>
     <tbody>
         <tr>
