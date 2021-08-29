@@ -13,6 +13,7 @@
         <tr>
             <td rowspan=5>Integrantes</td>
             <td>Nombre</td>
+            <td>Rol</td>
         </tr>
         <tr>
             <td>L3 Name D</td>
