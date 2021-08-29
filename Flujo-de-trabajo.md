@@ -19,7 +19,7 @@
 ### Flujo
 ---
 
-![](./../../../assets/images/gitflow.jpg)
+![GitFlow](../images/gitflow.jpg)
 
 ## Acuerdos
 | Acción | Quién | Cuándo | Dónde |
