@@ -21,7 +21,11 @@
 
 ![GitFlow](./images/git-flow.jpg)
 
-## Acuerdos
+### Acuerdos
+---
+  
+Indicar los acuerdos del equipo para uso de los repositorios y ramas. Incluir acciones como creaciÃ³n y clonaciÃ³n de repositorios, actualizaciones e integraciones (mezclas).
+
 | Acción | Quién | Cuándo | Dónde |
 |---|---|---|---|
 | Creación de una nueva rama a partir de la rama develop, debe empezar con el prefijo HU0XX. La implementación se debe realizar haciendo uso de TDD y Peer Programing. Se trabajará de manera asincrónica y se manejarán tres tipos de commits (Rojo) para prueba fallida, (Verde) para prueba exitosa y (Azul) para el refactor del código| [@Gerzon](https://github.com/Gerzon-MISO) [@Gustavo](https://github.com/gustavogv14) | Se requiera realizar las implementaciones de las nuevas funcionalidades. | feature |
@@ -32,8 +36,4 @@
 | Antes de crear una nueva rama se debe actualizar la rama develop (local) con un pull para tener el codigo actualizado | [@Gerzon](https://github.com/Gerzon-MISO) [@Gustavo](https://github.com/gustavogv14) | Antes de crear una nueva rama. | Develop (Local)  |
 |Se creará una rama por cada historia de usuario | [@Gerzon](https://github.com/Gerzon-MISO) [@Gustavo](https://github.com/gustavogv14) | Al empezar a implementar una nueva funcionalidad | Feature  |
 |Se usará el flujo git flow, y seguirá la siguiente secuencia Feature > Develop > Release > Main  | [@Gerzon](https://github.com/Gerzon-MISO) [@Gustavo](https://github.com/gustavogv14) | Cuando se integre una rama al repositorio remoto | Las ramas especificadas  |
-  
-### Acuerdos
----
-  
-Indicar los acuerdos del equipo para uso de los repositorios y ramas. Incluir acciones como creaciÃ³n y clonaciÃ³n de repositorios, actualizaciones e integraciones (mezclas).
+
