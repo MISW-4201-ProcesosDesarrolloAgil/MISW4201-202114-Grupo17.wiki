@@ -3,14 +3,14 @@
 | Código | Nombre | Descripción | Responsable | 
 | ------ | ------ | ----------- | ----------- |
 | [UX01](https://procesos-agiles-test.atlassian.net/browse/ECDLC-53?atlOrigin=eyJpIjoiNGRjMTQ1OGJlMmIzNDQzMWJiNmI4NjliODMwYmFjMDIiLCJwIjoiaiJ9) | Adicionar logo | Como melomano quisiera ver en todo momento el logo de la aplicación para que el sitio cuente  con una identidad para los usuarios. | [@Gerzon](https://github.com/Gerzon-MISO) |
-| [UX02](https://procesos-agiles-test.atlassian.net/browse/ECDLC-54?atlOrigin=eyJpIjoiMTdiMjEwNzU1MzI4NDU5NGIxYmIzMzkzMWFhZjUxMGMiLCJwIjoiaiJ9) | Adicionar encabezado y pie de pagina | [@Edgar](https://github.com/EdgarLunaG-442) |
+| [UX02](https://procesos-agiles-test.atlassian.net/browse/ECDLC-54?atlOrigin=eyJpIjoiMTdiMjEwNzU1MzI4NDU5NGIxYmIzMzkzMWFhZjUxMGMiLCJwIjoiaiJ9) | Adicionar encabezado y pie de pagina | Como melomano quisiera que la aplicación contara con un encabezado y pie de pagina para que lo usuarios puedan ver estructurada la pagina web. | [@Edgar](https://github.com/EdgarLunaG-442) |
 | [UX03](https://procesos-agiles-test.atlassian.net/browse/ECDLC-55?atlOrigin=eyJpIjoiODI1NGYxY2U0ZmYyNGEzNDk0OTE2Mjg0NDExZTQ2MGQiLCJwIjoiaiJ9) | Adicionar pagina acerca de | Como melomano quisiera que la aplicación contara con una pagina de ‘acerca de’ para que lo usuarios encuentren información sobre el sitio y los créditos. | [@Edgar](https://github.com/EdgarLunaG-442) |
 | [UX04](https://procesos-agiles-test.atlassian.net/browse/ECDLC-56?atlOrigin=eyJpIjoiNDk5YzM2ZDRjYzA5NDQzOWFjMGJkZGFiNGJkYTFlMWUiLCJwIjoiaiJ9) | Adicionar menú izquierda | Como melomano quisiera que la aplicación contara con un menú a la izquierda  para que lo usuarios puedan realizar acciones en el sitio. | [@Gerzon](https://github.com/Gerzon-MISO) |
-|||||
-|||||
-|||||
-|||||
-|||||
+| [UX06](https://procesos-agiles-test.atlassian.net/browse/ECDLC-58?atlOrigin=eyJpIjoiYTNhNzM4MGJlMTBjNDI0ODlhMDQxNmExZGY4ZmE1MDgiLCJwIjoiaiJ9) | Estructurar tablas intercaladas en gris y blanco. | Como melomano quisiera que la aplicación tuviera en las filas de las tablas un intercalado de colores gris y blanco para que lo usuarios puedan tener una mejor experiencia al momento de ver los registros. | [@Daniel](https://github.com/dlariosuniandes) |
+| [UX08](https://procesos-agiles-test.atlassian.net/browse/ECDLC-60?atlOrigin=eyJpIjoiYmE2ZmQ0MWYzYWM1NDQ3NDgwZGIwZjM4OWJiZjRiZmMiLCJwIjoiaiJ9) | Contar con una paleta de colores | Como melomano quisiera que la aplicación contara con una paleta de colores para que los usuarios puedan personalizar los colores en los que desea ver el sitio. | [@Daniel](https://github.com/dlariosuniandes) |
+| [CA01](https://procesos-agiles-test.atlassian.net/browse/ECDLC-26?atlOrigin=eyJpIjoiZDFkNTQ4YWYzYWJmNDFjYzlkOTZmMjgwMjBkNDE1MDYiLCJwIjoiaiJ9) | Seleccionar usuarios para compartir álbum | Como coleccionista quisiera compartir albumes con otros usuarios para que ellos puedan ver el contenido de éste. | [@Daniel](https://github.com/dlariosuniandes) |
+| [CA03](https://procesos-agiles-test.atlassian.net/browse/ECDLC-29?atlOrigin=eyJpIjoiNmVlZTYzYzdiNzM2NDE5NTgyY2U5NDVjYjBjNmM1NGMiLCJwIjoiaiJ9) | Ver en álbum los usuarios con los que se compartió | Como coleccionista quisiera ver en mis albumes las personas a quienes les he compartido alguno de éstos, para verificarlas y recordarlas en caso de ser necesario. | [@Gerzon](https://github.com/Gerzon-MISO) |
+| [CA04](https://procesos-agiles-test.atlassian.net/browse/ECDLC-32?atlOrigin=eyJpIjoiYTc3NDNjZDQ5YzY0NDUwNTg5MjI2ODFhYzQyYTdiODgiLCJwIjoiaiJ9) | Agregar a mi lista de álbumes los álbumes que me han compartido. | Como coleccionista me gustaría que se añadieran a mi lista de albumes aquellos que me han compartido, para poder interactuar con éstos. | [@Juan](https://github.com/jc-nieto) |
 
 ## Historias de usuario: Spring 2
 
