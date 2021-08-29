@@ -24,17 +24,13 @@
 <table>
   <tbody>
   <tr>
-    <th>Proyetco</th>
-    <th colspan="2">Apli</th>
-    <th></th>
-    <th></th>
+    <th>Proyecto</th>
+    <th colspan="2">Aplicación Ionic</th>
   </tr>
   <tr>
     <td>Grupo</td>
     <td>Nombre</td>
     <td>Rol</td>
-    <td></td>
-    <td></td>
   </tr>
   <tr>
     <td rowspan="2">Integrantes</td>
