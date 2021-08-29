@@ -1,0 +1,1 @@
+Enlace a Youtube de la [sesión de estimación Planning Poker](https://youtu.be/suHypoR4J7g)
