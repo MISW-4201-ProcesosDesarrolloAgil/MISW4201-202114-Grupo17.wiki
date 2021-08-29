@@ -1,1 +1,1 @@
-Enlace a OneDrive del [Calaculo de la velocidad del equipo](https://miro.com/welcomeonboard/Wk5RM2ZLOGdNSWdqQzRsTUxUclJtQ3ljT0V1ZnIyZWlqd0JjdHB6bEE1MllRUm1DUFlIWXA4dkQ4TVY4TXBFOXwzMDc0NDU3MzU2MTAxODk1MTc2)(https://uniandes-my.sharepoint.com/:x:/g/personal/jc_nieto_uniandes_edu_co/EbIk0wmQVnFFnZ4exgQkJB4BZzUWP_PyQC5cwVIKi8ZL5w?e=RLIQgI)
+Enlace a OneDrive del [Calaculo de la velocidad del equipo](https://uniandes-my.sharepoint.com/:x:/g/personal/jc_nieto_uniandes_edu_co/EbIk0wmQVnFFnZ4exgQkJB4BZzUWP_PyQC5cwVIKi8ZL5w?e=RLIQgI)
