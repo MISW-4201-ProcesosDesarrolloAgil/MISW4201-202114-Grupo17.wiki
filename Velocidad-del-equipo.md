@@ -1,1 +1,1 @@
-Enlace a OneDrive del [Calculo de la velocidad del equipo](https://uniandes-my.sharepoint.com/:x:/g/personal/jc_nieto_uniandes_edu_co/EbIk0wmQVnFFnZ4exgQkJB4BZzUWP_PyQC5cwVIKi8ZL5w?e=RLIQgI)
+Enlace a SharePoint del [Calculo de la velocidad del equipo](https://uniandes-my.sharepoint.com/:x:/g/personal/jc_nieto_uniandes_edu_co/EbIk0wmQVnFFnZ4exgQkJB4BZzUWP_PyQC5cwVIKi8ZL5w?e=RLIQgI)
