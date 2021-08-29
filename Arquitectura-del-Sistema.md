@@ -7,7 +7,8 @@
             <td rowspan=1>Aplicación Ionic</td>
         </tr>
         <tr>
-            <td>L3 Name B</td>
+            <td rowspan=1>Grupo</td>
+            <td rowspan=1>17</td>
         </tr>
         <tr>
             <td rowspan=2>L2 Name B</td>
