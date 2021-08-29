@@ -1,0 +1,1 @@
+Enlace a OneDrive del [Documento de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/g_bautistag_uniandes_edu_co/EaueUZtufNdBo969xR_pUmUBcO_srDz-Lm71M3L89Y5A0g?e=2MxHCo)
