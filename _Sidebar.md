@@ -7,7 +7,7 @@
 #### [Seguimiento y Control](Seguimiento-y-Control)
 - [Canvas del equipo](Canvas-del-equipo)
 - [Velocidad del equipo](Velocidad-del-equipo)
-- [Sesión de estimación](Sesion-estimación)
+- [Sesión de estimación](Sesión-estimación)
 #### [Requerimientos](Requerimientos)
 #### [Flujos de trabajo](Flujos-de-trabajo)
 - [Flujo de trabajo](Flujo-de-trabajo)
