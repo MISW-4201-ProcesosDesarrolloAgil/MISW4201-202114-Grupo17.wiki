@@ -1,13 +1,11 @@
 # Información del equipo de desarrollo:
 
 <table>
-<thead>
+  <tbody>
   <tr>
-    <th>Proyetco</th>
+    <th>Proyecto</th>
     <th colspan="2">Aplicación Ionic</th>
   </tr>
-</thead>
-<tbody>
   <tr>
     <td>Grupo</td>
     <td colspan="2">17</td>
