@@ -4,16 +4,17 @@
 | Nombre | Ubicación (url/directorio) | Propósito |
 |---|---|---|
 | MISW4201-202114-Grupo17 | [URL repositorio Grupo 17](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo17) | Repositorio para el proyecto Ionic |
-  
-### Ramas
+
+## Ramas
 ---
-  
-|Nombre rama   |PropÃ³sito   |
+
+| Nombre rama | Propósito |
 |---|---|
-|Master / Main   | Esta rama contiene el paquete de funcionalidades entregadas al cliente.   |
-|Release   | Esta rama contiene el paquete de funcionalidades listas para ser entregadas al cliente, aquÃ­ se pueden realizar ajustes menores a la funcionalidad, pruebas o documentaciÃ³n de cÃ³digo.   |
-|Desarrollo   | En esta rama se integran los cambios desarrollados en cada feature. |
-|Features   | Cada rama feature contiene la implementaciÃ³n de una funcionalidad o historia de usuario. |
+| main | [Rama permante] Rama principal del proyecto, en esta rama ira el código que genera la aplicación en entorno de producción. |
+| hotfix | [Rama temporal] Rama para la solución de incidentes identificados en el ambiente de producción. |
+| release | [Rama temporal] Rama para integrar las entregas de funcionalidades listas para ser entregadas al usuario final, aquí se  pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código. |
+| develop | [Rama permante] Rama base de donde se deben integrar las nuevas funcionalidades desarrollas en cada feature. |
+| feature | [Rama temporal] Rama sobre la cual se realizaran la implementación de funcionalidades o historias de usuarios. Esta rama se genera en ambientes de desarrollo locales. |
 
 ### Flujo
 ---
