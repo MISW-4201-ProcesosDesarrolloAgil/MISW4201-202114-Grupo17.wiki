@@ -12,7 +12,11 @@
 - [Listado de Historias de Usuario](Listado-Historias-de-Usuario)
 #### [Flujos de trabajo](Flujos-de-trabajo)
 - [Flujo de trabajo](Flujo-de-trabajo)
-#### [Arquitectura del Sistema](Arquitectura-del-Sistema)
+#### [Estrategia de arquitectura - General](Arquitectura-del-Sistema)
+- [Arquitectura - Inicial](Arquitectura-Inicial) 
+- [Arquitectura - Sprint 1](Arquitectura-Sprint-1)
+- [Arquitectura - Sprint 2](Arquitectura-Sprint-2)
+- [Arquitectura - Sprint 3](Arquitectura-Sprint-3)
 - [Documento de arquitectura](Documento-arquitectura)
 #### [Documentación para Usuarios](Documentación-para-Usuarios)
 
