@@ -4,7 +4,7 @@
     <tbody>
         <tr>
             <td rowspan=4>**Proyecto**</td>
-            <td rowspan=2>L2 Name A</td>
+            <td rowspan=2>Aplicación Ionic</td>
             <td>L3 Name A</td>
         </tr>
         <tr>
