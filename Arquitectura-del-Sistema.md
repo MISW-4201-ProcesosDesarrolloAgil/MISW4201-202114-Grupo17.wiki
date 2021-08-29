@@ -22,15 +22,13 @@
 </table>
 
 <table>
-<thead>
+  <tbody>
   <tr>
     <th>Proyetco</th>
     <th colspan="2">Apli</th>
     <th></th>
     <th></th>
   </tr>
-</thead>
-<tbody>
   <tr>
     <td>Grupo</td>
     <td>Nombre</td>
