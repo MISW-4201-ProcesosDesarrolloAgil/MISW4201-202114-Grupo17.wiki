@@ -4,7 +4,7 @@
   <tbody>
   <tr>
     <th>Proyecto</th>
-    <th colspan="2">Aplicación Ionic</th>
+    <td colspan="2">Aplicación Ionic</td>
   </tr>
   <tr>
     <td>Grupo</td>
