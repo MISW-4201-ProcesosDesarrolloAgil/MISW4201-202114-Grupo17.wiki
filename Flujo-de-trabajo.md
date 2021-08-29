@@ -1,15 +1,9 @@
-## GitFlow base
-
-
-A continuaciÃ³n se propone un flujo de trabajo base para el desarrollo del proyecto del curso. Evaluar en equipo si estÃ¡n de acuerdo con las ramas propuestas, realizar los ajustes que consideren necesarios y completar la informaciÃ³n solicitada.
-
-### Repositorios
+## Repositorios
 ---
 
-|Nombre   |UbicaciÃ³n (url/directorio)   |PropÃ³sito   |
+| Nombre | Ubicación (url/directorio) | Propósito |
 |---|---|---|
-|<< Nombre del repositorio >>   |<< UbicaciÃ³n >>  |<< PropÃ³sito repositorio >>   |
-
+| MISW4201-202114-Grupo17 | https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo17 | Repositorio para el proyecto Ionic |
   
 ### Ramas
 ---
