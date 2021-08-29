@@ -47,4 +47,7 @@ El proyecto consiste en evolucionar las funcionalidades de la aplicación IONIC 
 * Canciones Favoritas 
 * Filtrado
 
-Su alcance está definido a partir de los requerimientos documentados.
+Además, se planean hacer diferentes ajustes en el apartado del Frontend y UX. Su alcance está definido a partir de los requerimientos documentados.
+
+# 3. Requerimientos:
+
