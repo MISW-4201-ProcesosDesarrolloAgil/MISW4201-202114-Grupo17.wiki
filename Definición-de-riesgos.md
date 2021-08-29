@@ -1,0 +1,1 @@
+Enlace a SharePoint de la [Definición de riesgos](https://uniandes-my.sharepoint.com/:x:/g/personal/ef_luna442_uniandes_edu_co/EZ7yQhzyxxdFvMKFdCYEufEBxLYPSSZs4eDs5xhmt0V0rQ?e=X4dhUm)
