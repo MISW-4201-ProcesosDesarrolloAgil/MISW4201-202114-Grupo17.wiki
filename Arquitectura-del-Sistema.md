@@ -36,11 +36,15 @@
 
 # 2. Contexto del problema
 
-Durante el proyecto se pretende ampliar las funcionalidades de la aplicación IONIC que ha sido entregada a nuestro equipo por el creador de la misma. Las épicas o funcionalidades con las que se pretende trabajar son las siguientes: 
+El propósito de esta herramienta es ofrecer a los melómanos, coleccionistas y personas con grandes volúmenes de música recolectada, la posibilidad de almacenar en línea la información de su colección musical, y tener un espacio para buscar y ubicar las canciones y álbumes que quiere escuchar de su colección de manera más fácil. (Alcance actual)
+
+El proyecto consiste en evolucionar las funcionalidades de la aplicación IONIC que ha sido entregada a nuestro equipo por el creador de la misma. Las épicas o funcionalidades con las que se pretende trabajar son las siguientes: 
 
 * Compartir con Amigos 
 * Hilos de conversación 
 * Notificaciones 
 * Puntuación 
 * Canciones Favoritas 
-* Filtrado 
+* Filtrado
+
+Su alcance está definido a partir de los requerimientos documentados.
