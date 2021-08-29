@@ -11,8 +11,8 @@
             <td rowspan=1>17</td>
         </tr>
         <tr>
-            <td rowspan=2>L2 Name B</td>
-            <td>L3 Name C</td>
+            <td rowspan=5>Integrantes</td>
+            <td>Nombre</td>
         </tr>
         <tr>
             <td>L3 Name D</td>
