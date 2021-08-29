@@ -7,7 +7,7 @@
 - [Canvas del equipo](Canvas-del-equipo)
 #### [Requerimientos](Requerimientos)
 #### [Flujos de trabajo] (Flujos-de-trabajo)
-- [Flujo de trabajo]
+- [Flujo de trabajo](Flujo-de-trabajo)
 #### [Arquitectura del Sistema](Arquitectura-del-Sistema)
 #### [Documentación para Usuarios](Documentación-para-Usuarios)
 
