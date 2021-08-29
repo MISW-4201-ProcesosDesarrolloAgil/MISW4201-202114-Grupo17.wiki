@@ -1,49 +1,37 @@
 # Información del equipo de desarrollo:
 
 <table>
-    <tbody>
-        <tr>
-            <td rowspan=1>Proyecto</td>
-            <td rowspan=1>Aplicación Ionic</td>
-        </tr>
-        <tr>
-            <td rowspan=1>Grupo</td>
-            <td rowspan=1>17</td>
-        </tr>
-        <tr>
-            <td rowspan=5>Integrantes</td>
-            <td>Nombre</td>
-            <td>Rol</td>
-        </tr>
-        <tr>
-            <td>L3 Name D</td>
-        </tr>
-    </tbody>
-</table>
-
-<table>
-  <tbody>
+<thead>
   <tr>
-    <th>Proyecto</th>
+    <th>Proyetco</th>
     <th colspan="2">Aplicación Ionic</th>
   </tr>
+</thead>
+<tbody>
   <tr>
     <td>Grupo</td>
+    <td colspan="2">17</td>
+  </tr>
+  <tr>
+    <td rowspan="5">Integrantes</td>
     <td>Nombre</td>
     <td>Rol</td>
   </tr>
   <tr>
-    <td rowspan="2">Integrantes</td>
     <td>1</td>
-    <td>2</td>
-    <td></td>
-    <td></td>
+    <td>5</td>
   </tr>
   <tr>
-    <td>1</td>
     <td>2</td>
-    <td></td>
-    <td></td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>7</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>8</td>
   </tr>
 </tbody>
 </table>
