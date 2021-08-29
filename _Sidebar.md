@@ -9,5 +9,6 @@
 #### [Flujos de trabajo](Flujos-de-trabajo)
 - [Flujo de trabajo](Flujo-de-trabajo)
 #### [Arquitectura del Sistema](Arquitectura-del-Sistema)
+- [Documento de arquitectura](Documento-arquitectura)
 #### [Documentación para Usuarios](Documentación-para-Usuarios)
 
