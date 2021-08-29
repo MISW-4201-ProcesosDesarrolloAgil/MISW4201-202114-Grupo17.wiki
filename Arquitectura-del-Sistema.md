@@ -7,29 +7,29 @@
     <td colspan="2">Aplicación Ionic</td>
   </tr>
   <tr>
-    <td>Grupo</td>
+    <th>Grupo</th>
     <td colspan="2">17</td>
   </tr>
   <tr>
-    <td rowspan="5">Integrantes</td>
-    <td>Nombre</td>
-    <td>Rol</td>
+    <th rowspan="5">Integrantes</th>
+    <th>Nombre</th>
+    <th>Rol</th>
   </tr>
   <tr>
-    <td>1</td>
-    <td>5</td>
+    <td>Gerzon Guillermo Bautista Gonzalez</td>
+    <td>Scrum Master</td>
   </tr>
   <tr>
-    <td>2</td>
-    <td>6</td>
+    <td>Edgar Fabian Luna Gelvez</td>
+    <td>Desarrollador</td>
   </tr>
   <tr>
-    <td>3</td>
-    <td>7</td>
+    <td>Juan Carlos Nieto Zárate</td>
+    <td>Desarrollador</td>
   </tr>
   <tr>
-    <td>4</td>
-    <td>8</td>
+    <td>Daniel Alberto Larios Torres</td>
+    <td>Desarrollador</td>
   </tr>
 </tbody>
 </table>
