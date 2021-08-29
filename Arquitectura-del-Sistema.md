@@ -1,4 +1,4 @@
-# Información del equipo de desarrollo:
+# 1. Información del equipo de desarrollo:
 
 <table>
   <tbody>
@@ -33,3 +33,14 @@
   </tr>
 </tbody>
 </table>
+
+# 2. Contexto del problema
+
+Durante el proyecto se pretende ampliar las funcionalidades de la aplicación IONIC que ha sido entregada a nuestro equipo por el creador de la misma. Las épicas o funcionalidades con las que se pretende trabajar son las siguientes: 
+
+* Compartir con Amigos 
+* Hilos de conversación 
+* Notificaciones 
+* Puntuación 
+* Canciones Favoritas 
+* Filtrado 
