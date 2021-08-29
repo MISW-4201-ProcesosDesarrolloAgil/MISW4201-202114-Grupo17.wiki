@@ -3,9 +3,8 @@
 <table>
     <tbody>
         <tr>
-            <td rowspan=4>**Proyecto**</td>
-            <td rowspan=2>Aplicación Ionic</td>
-            <td>L3 Name A</td>
+            <td rowspan=1>Proyecto</td>
+            <td rowspan=1>Aplicación Ionic</td>
         </tr>
         <tr>
             <td>L3 Name B</td>
