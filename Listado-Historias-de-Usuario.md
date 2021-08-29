@@ -16,3 +16,9 @@
 
 | Código | Nombre | Descripción | Responsable | 
 | ------ | ------ | ----------- | ----------- |
+| [UX05](https://procesos-agiles-test.atlassian.net/browse/ECDLC-57?atlOrigin=eyJpIjoiZDQxYWM1NTUwMDhjNDE2NmIyOGVmMDcwZDE4ZDlhZTgiLCJwIjoiaiJ9) | Estructurar sitio responsive | Como melomano quisiera que la aplicación contara con una estructura responsive para que los usuarios lo visualicen correctamente desde diferentes dispositivos. |  |
+| [UX07](https://procesos-agiles-test.atlassian.net/browse/ECDLC-59?atlOrigin=eyJpIjoiMGJjNDNjMDkwN2JjNGJlZmJkMTJmMzFhMzkwMjVmMzYiLCJwIjoiaiJ9) | Visualizar tiempos de canción con formato XX:XX | Como melomano quisiera que la aplicación visualizara los tiempos de la canción en el formato mm:ss  para que lo usuarios tengan una mejor visualización de la duración. | @Daniel](https://github.com/dlariosuniandes) |
+| [UX09](https://procesos-agiles-test.atlassian.net/browse/ECDLC-61?atlOrigin=eyJpIjoiNDg4MGFjMzM2N2U5NDdiZjg1MTM1MjE0ZGY4MmQwNTciLCJwIjoiaiJ9) | Internacionalizar sitio | Como melomano quisiera que la aplicación contara con internacionalización para los usuarios que tengan otras preferencias de idioma. | [@Juan](https://github.com/jc-nieto) |
+| [CA02]()https://procesos-agiles-test.atlassian.net/browse/ECDLC-28?atlOrigin=eyJpIjoiNDIwYjY2ZmNmOWRmNDMzNGEwYzRiYTc1MTkyNjE0ZjYiLCJwIjoiaiJ9 || Seleccionar usuarios para compartir canción| [@Edgar](https://github.com/EdgarLunaG-442) |
+| [CA05]() ||| [@Gerzon](https://github.com/Gerzon-MISO) |
+| [CA06]() ||| [@Juan](https://github.com/jc-nieto) |
