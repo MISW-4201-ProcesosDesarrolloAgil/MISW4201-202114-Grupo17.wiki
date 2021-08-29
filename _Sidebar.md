@@ -17,6 +17,5 @@
 - [Arquitectura - Sprint 1](Arquitectura-Sprint-1)
 - [Arquitectura - Sprint 2](Arquitectura-Sprint-2)
 - [Arquitectura - Sprint 3](Arquitectura-Sprint-3)
-- [Documento de arquitectura](Documento-arquitectura)
 #### [Documentación para Usuarios](Documentación-para-Usuarios)
 
