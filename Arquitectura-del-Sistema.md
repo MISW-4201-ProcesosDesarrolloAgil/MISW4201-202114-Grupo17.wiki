@@ -69,3 +69,28 @@ Además, se planean hacer diferentes ajustes en el apartado del Frontend y UX. S
 | [CA05](https://procesos-agiles-test.atlassian.net/browse/ECDLC-33?atlOrigin=eyJpIjoiMjVkNTEzZDVkYmU2NDVhM2EwOGI3MWQ0MGE1YTdmNzkiLCJwIjoiaiJ9) | Ver en canción los usuarios con los que se compartió. | Como coleccionista quisiera ver en mis canciones las personas a quienes les he compartido , para verificarlas y recordarlas en caso de ser necesario |
 | [CA06](https://procesos-agiles-test.atlassian.net/browse/ECDLC-35?atlOrigin=eyJpIjoiMTQ1Nzk4YzI5YjdkNGRlYWFiNzZhYTg4Y2NiOGNlNTEiLCJwIjoiaiJ9) | Agregar a mi lista de canciones las canciones que me han compartido. | Como coleccionista me gustaría que se añadieran a mi lista de canciones aquellas que me han compartido, para poder interactuar con éstas. |
 
+# 4.Control de cambios
+<table>
+  <tbody>
+  <tr>
+    <th>ID</th>
+    <td colspan="2">C1</td>
+  </tr>
+  <tr>
+    <th>Tipo</th>
+    <td colspan="2">Formato</td>
+  </tr>
+  <tr>
+    <th>Cambio</th>
+    <td colspan="2">Versión inicial del documento.</td>
+  </tr>
+  <tr>
+    <th>Impacto</th>
+    <td colspan="2">No genera ningún impacto al ser una versión inicial.</td>
+  </tr>
+  <tr>
+    <th>Decisión</th>
+    <td colspan="2">Se establece la versión inicial del diseño de arquitectura.</td>
+  </tr>
+  </tbody>
+</table>
