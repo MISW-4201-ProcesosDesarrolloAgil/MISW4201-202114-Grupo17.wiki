@@ -1,17 +1,17 @@
 # Planificación
-![GitFlow](./images/planificacion.jpg)
+![Planificación](./images/planificacion.jpg)
 
 
 # Visión de arquitectura
 
 ## Diagrama de contexto
-![GitFlow](./images/contexto.jpg)
+![Diagrama de contexto](./images/contexto.jpg)
 
 ## Diagrama de componentes
-![GitFlow](./images/componentes.jpg)
+![Diagrama de componentes](./images/componentes.png)
 
 ## Diagrama de clases
-![GitFlow](./images/clases.jpg)
+![Diagrama de clases](./images/clases.png)
 
 ## Diagrama de despliegue
-![GitFlow](./images/despliegue.jpg)
+![Diagrama de despliegue](./images/despliegue.jpg)
