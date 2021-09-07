@@ -8,6 +8,7 @@
 - [Canvas del equipo](Canvas-del-equipo)
 - [Velocidad del equipo](Velocidad-del-equipo)
 - [Sesión de estimación](Sesión-estimación)
+- [Daily meetings](Daily-meetings)
 #### [Requerimientos](Requerimientos)
 - [Listado de Historias de Usuario](Listado-Historias-de-Usuario)
 #### [Flujos de trabajo](Flujos-de-trabajo)
