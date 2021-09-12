@@ -9,6 +9,7 @@
 - [Velocidad del equipo](Velocidad-del-equipo)
 - [Sesión de estimación](Sesión-estimación)
 - [Daily meetings](Daily-meetings)
+- [Sprint Review](Sprint-Review)
 - [Sprint Retrospective](Sprint-Retrospective)
 #### [Requerimientos](Requerimientos)
 - [Listado de Historias de Usuario](Listado-Historias-de-Usuario)
