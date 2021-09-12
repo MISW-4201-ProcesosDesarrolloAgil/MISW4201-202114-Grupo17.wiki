@@ -1,1 +1,1 @@
-Presentación de la retrospectiva [Sprint 1](https://uniandes-my.sharepoint.com/:p:/g/personal/g_bautistag_uniandes_edu_co/EY9NXWt4IKBCkecRzhoj3yoB_AX12D5I0ssMxmyXMo7egg?e=RNyOFs)
+Enlace a SharePoint de la [Presentación de la retrospectiva](https://uniandes-my.sharepoint.com/:p:/g/personal/g_bautistag_uniandes_edu_co/EY9NXWt4IKBCkecRzhoj3yoB_AX12D5I0ssMxmyXMo7egg?e=RNyOFs)
