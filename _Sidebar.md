@@ -14,6 +14,7 @@
 #### [Flujos de trabajo](Flujos-de-trabajo)
 - [Flujo de trabajo](Flujo-de-trabajo)
 #### [Estrategia de arquitectura - General](Arquitectura-del-Sistema)
+- [Arquitectura del sistema](Arquitectura-Sistema)
 - [Arquitectura - Inicial](Arquitectura-Inicial) 
 - [Arquitectura - Sprint 1](Arquitectura-Sprint-1)
 - [Arquitectura - Sprint 2](Arquitectura-Sprint-2)
