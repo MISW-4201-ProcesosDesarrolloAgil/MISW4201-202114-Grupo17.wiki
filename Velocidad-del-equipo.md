@@ -1,3 +1,3 @@
 Enlace a SharePoint del [Calculo de la velocidad del equipo - Sprint 1](https://uniandes-my.sharepoint.com/:x:/g/personal/jc_nieto_uniandes_edu_co/EbIk0wmQVnFFnZ4exgQkJB4BZzUWP_PyQC5cwVIKi8ZL5w?e=RLIQgI)
 
-Enlace a SharePoint del [Calculo de la velocidad del equipo - Sprint 2](https://uniandes-my.sharepoint.com/:x:/g/personal/jc_nieto_uniandes_edu_co/EbIk0wmQVnFFnZ4exgQkJB4BZzUWP_PyQC5cwVIKi8ZL5w?e=RLIQgI)
+Enlace a SharePoint del [Calculo de la velocidad del equipo - Sprint 2](https://uniandes-my.sharepoint.com/:x:/g/personal/g_bautistag_uniandes_edu_co/EbQ_Xn7yrRtMqUD_iZ-7tjUBw6-TgUqNopnjNZZxDEJTJg?e=adcAja)
