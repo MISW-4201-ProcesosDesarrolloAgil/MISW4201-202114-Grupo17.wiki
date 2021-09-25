@@ -1,1 +1,1 @@
-Enlace a SharePoint de la [Presentación de Bad Smells]
+Enlace a SharePoint de la [presentación de Bad Smells](https://uniandes-my.sharepoint.com/:p:/g/personal/g_bautistag_uniandes_edu_co/ETJVbUAbM79CuitEaIei-E4BFxVzdqZwwcBs0UAfkh0YKA?e=CzKwFe)
