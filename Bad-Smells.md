@@ -1,0 +1,1 @@
+Enlace a SharePoint de la [Presentación de Bad Smells]
