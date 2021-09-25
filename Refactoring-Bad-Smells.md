@@ -1,0 +1,1 @@
+El objetivo de esta sección es proveer la información de las acciones tomadas de Refactoring para resolver los Bad Smells identificados en la aplicación.
