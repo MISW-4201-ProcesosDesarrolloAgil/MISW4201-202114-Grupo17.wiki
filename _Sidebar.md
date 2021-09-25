@@ -20,6 +20,6 @@
 - [Arquitectura - Inicial](Arquitectura-Inicial) 
 - [Arquitectura - Sprint 1](Arquitectura-Sprint-1)
 - [Arquitectura - Sprint 2](Arquitectura-Sprint-2)
-- [Arquitectura - Sprint 3](Arquitectura-Sprint-3)
-#### [Documentación para Usuarios](Documentación-para-Usuarios)
+#### [Refactoring y Bad Smells](Refactoring-Bad-Smells)
+- [Bad Smells](Bad-Smells)
 
